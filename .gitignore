@@ -1,0 +1,29 @@
+# Binaries
+main
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Build output
+/bin/
+/build/
+/dist/
+
+# Go modules vendor dir (jika pakai `go mod vendor`)
+/vendor/
+
+# IDE / editor
+.vscode/
+.idea/
+*.iml
+
+# OS / misc
+.DS_Store
+Thumbs.db
+
+# Env / secrets
+.env
+.env.*
+
