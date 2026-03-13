@@ -10,11 +10,20 @@ import (
 	"github.com/gofiber/fiber/v2"
 	"github.com/gofiber/fiber/v2/middleware/logger"
 	"github.com/gofiber/fiber/v2/middleware/recover"
+	"github.com/joho/godotenv"
 )
 
 var startTime = time.Now()
 
 func main() {
+	// Load environment variables from .env if present (ignore error if file does not exist).
+	_ = godotenv.Load()
+
+	port := os.Getenv("PORT")
+	if port == "" {
+		port = "3000"
+	}
+
 	app := fiber.New(fiber.Config{
 		AppName: "Go Fiber Starter",
 	})
@@ -28,7 +37,7 @@ func main() {
 
 	// Graceful shutdown support
 	go func() {
-		if err := app.Listen(":8080"); err != nil {
+		if err := app.Listen(":" + port); err != nil {
 			log.Printf("Fiber stopped: %v", err)
 		}
 	}()

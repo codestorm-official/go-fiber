@@ -1,0 +1,28 @@
+# Build artifacts
+bin/
+build/
+dist/
+main
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# VCS
+.git
+.gitignore
+
+# IDE / editor
+.vscode/
+.idea/
+*.iml
+
+# Environment / secrets
+.env
+.env.*
+
+# OS / misc
+.DS_Store
+Thumbs.db
+

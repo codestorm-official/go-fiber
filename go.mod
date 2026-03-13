@@ -2,7 +2,10 @@ module go-fiber
 
 go 1.22
 
-require github.com/gofiber/fiber/v2 v2.52.12
+require (
+	github.com/gofiber/fiber/v2 v2.52.12
+	github.com/joho/godotenv v1.5.1
+)
 
 require (
 	github.com/andybalholm/brotli v1.1.0 // indirect
