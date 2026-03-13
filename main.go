@@ -7,9 +7,9 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/gofiber/fiber/v2"
-	"github.com/gofiber/fiber/v2/middleware/logger"
-	"github.com/gofiber/fiber/v2/middleware/recover"
+	"github.com/gofiber/fiber/v3"
+	"github.com/gofiber/fiber/v3/middleware/logger"
+	"github.com/gofiber/fiber/v3/middleware/recover"
 	"github.com/joho/godotenv"
 )
 
@@ -56,14 +56,14 @@ func main() {
 
 func registerRoutes(app *fiber.App) {
 	// Root endpoint
-	app.Get("/", func(c *fiber.Ctx) error {
+	app.Get("/", func(c fiber.Ctx) error {
 		return c.JSON(fiber.Map{
 			"message": "Welcome to Go Fiber Starter",
 		})
 	})
 
 	// Health check endpoint
-	app.Get("/health", func(c *fiber.Ctx) error {
+	app.Get("/health", func(c fiber.Ctx) error {
 		uptime := time.Since(startTime).Round(time.Second).String()
 
 		return c.JSON(fiber.Map{
@@ -73,7 +73,7 @@ func registerRoutes(app *fiber.App) {
 	})
 
 	// Simple status/ping endpoint
-	app.Get("/status", func(c *fiber.Ctx) error {
+	app.Get("/status", func(c fiber.Ctx) error {
 		return c.SendStatus(fiber.StatusOK)
 	})
 }

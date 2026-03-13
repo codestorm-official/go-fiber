@@ -1,6 +1,6 @@
-# Go Fiber
+# Go Fiber Starter
 
-Simple starter project using [Fiber](https://github.com/gofiber/fiber) (v2).
+Simple starter project using [Fiber](https://github.com/gofiber/fiber) (v3).
 
 ## Features
 
@@ -12,7 +12,7 @@ Simple starter project using [Fiber](https://github.com/gofiber/fiber) (v2).
 
 ## Getting Started
 
-Make sure Go is installed (recommended Go 1.22+).
+Make sure Go is installed (recommended Go 1.25+).
 
 ```bash
 go mod tidy
