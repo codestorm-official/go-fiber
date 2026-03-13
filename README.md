@@ -2,6 +2,8 @@
 
 Simple starter project using [Fiber](https://github.com/gofiber/fiber) (v3).
 
+[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/go-fiber-1?referralCode=asepsp&utm_medium=integration&utm_source=template&utm_campaign=generic)
+
 ## Features
 
 - **Root endpoint**: `GET /` → returns a welcome JSON message.
